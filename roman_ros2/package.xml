@@ -5,7 +5,7 @@
   <version>0.0.0</version>
   <description>TODO: Package description</description>
   <maintainer email="mbpeterson70@gmail.com">masonbp</maintainer>
-  <license>TODO: License declaration</license>
+  <license>BSD-3-Clause</license>
 
   <exec_depend>std_srvs</exec_depend>
   <exec_depend>sensor_msgs_py</exec_depend>
